@@ -1,0 +1,16 @@
+venv/
+.venv/
+.git/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pt
+*.weights
+data/videos_entrada/
+data/videos_processados/
+data/fotos/
+CONTEXTO_CONTINUACAO.md

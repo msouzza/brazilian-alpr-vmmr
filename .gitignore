@@ -34,6 +34,7 @@ env/
 ENV/
 env.bak/
 venv.bak/
+.pytest_cache/
 
 # Video files (ignora gravações pesadas de dashcam)
 *.mp4
@@ -91,3 +92,6 @@ Thumbs.db
 ehthumbs.db
 [Dd]esktop.ini
 $RECYCLE.BIN/
+
+# Documentos locais de contexto interno (nao publicar no GitHub)
+CONTEXTO_CONTINUACAO.md

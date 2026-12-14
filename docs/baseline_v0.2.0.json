@@ -1,0 +1,80 @@
+{
+  "tag": "v0.2.0-baseline",
+  "recorded_at": "2026-12-14",
+  "dataset": {
+    "total_vehicles": 36,
+    "videos": [
+      "L_20260722160733_109.mp4",
+      "N_20260914205129_043_0010.mp4"
+    ],
+    "conditions": {
+      "dia_frontal": 16,
+      "dia_traseira": 10,
+      "lateral": 8,
+      "noite_traseira": 2,
+      "moto": 0
+    }
+  },
+  "unit_tests": {
+    "pytest_passed": 168,
+    "pytest_failed": 0
+  },
+  "metrics_wilson_95ci": {
+    "plate_exact": {
+      "k": 18,
+      "n": 22,
+      "rate": 0.8182,
+      "pct": 81.8,
+      "ci95_low_pct": 61.5,
+      "ci95_high_pct": 92.7
+    },
+    "plate_le_1_char_error": {
+      "k": 20,
+      "n": 22,
+      "rate": 0.9091,
+      "pct": 90.9,
+      "ci95_low_pct": 72.2,
+      "ci95_high_pct": 97.5
+    },
+    "color_correct": {
+      "k": 12,
+      "n": 20,
+      "rate": 0.6,
+      "pct": 60.0,
+      "ci95_low_pct": 38.7,
+      "ci95_high_pct": 78.1
+    },
+    "vmmr_top1_all": {
+      "k": 12,
+      "n": 35,
+      "rate": 0.3429,
+      "pct": 34.3,
+      "ci95_low_pct": 20.8,
+      "ci95_high_pct": 50.8
+    },
+    "vmmr_top3_all": {
+      "k": 17,
+      "n": 35,
+      "rate": 0.4857,
+      "pct": 48.6,
+      "ci95_low_pct": 33.0,
+      "ci95_high_pct": 64.4
+    },
+    "vmmr_top1_high_conf": {
+      "k": 10,
+      "n": 19,
+      "rate": 0.5263,
+      "pct": 52.6,
+      "ci95_low_pct": 31.7,
+      "ci95_high_pct": 72.7
+    },
+    "vmmr_top3_high_conf": {
+      "k": 11,
+      "n": 19,
+      "rate": 0.5789,
+      "pct": 57.9,
+      "ci95_low_pct": 36.3,
+      "ci95_high_pct": 76.9
+    }
+  }
+}

@@ -27,4 +27,4 @@ jobs:
           pip install pytest>=8.0.0 openpyxl>=3.1.2 numpy opencv-python-headless>=4.9.0 pillow>=10.0.0
 
       - name: Run pytest suite
-        run: pytest -v
+        run: python -m pytest -v
