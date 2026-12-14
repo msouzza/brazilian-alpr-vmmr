@@ -18,7 +18,7 @@ import webbrowser
 from datetime import date, datetime, time
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
@@ -67,7 +67,7 @@ def _extrair_nome_foto(foto: Any) -> str:
     bruto = str(foto or "").strip()
     if not bruto or bruto == "-":
         return ""
-    nome = Path(bruto).name.strip()
+    nome = PurePosixPath(bruto.replace("\\", "/")).name.strip()
     if not nome or nome in {"-", "."}:
         return ""
     return nome
