@@ -1,3 +1,6 @@
+# Reproducible lightweight QA / CI test-runner image (pytest + CPU PyTorch).
+# Note: For full 4K video ALPR/VMMR inference (YOLO, FastPlateOCR, SigLIP),
+# install full requirements.txt on a CUDA host (see setup.bat / README.md).
 FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
